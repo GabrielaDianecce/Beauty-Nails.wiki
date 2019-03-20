@@ -1,0 +1,2 @@
+El cronograma ayudará a saber que tareas deben ser realizadas, a cada semana, a lo largo del año lectivo. 
+Éste, debe contener todas las fechas de las clases dictadas y feriados para poder guiarnos en cuanto al trabajo. 
