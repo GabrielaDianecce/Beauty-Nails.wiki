@@ -1,0 +1,1 @@
+Teniendo en cuenta el lavantamiento de requisitos, hice un análisis de los puntos positivos que me gustaria implementar en mi sistema, y viendo de que formas eso podria ser hecho. 
