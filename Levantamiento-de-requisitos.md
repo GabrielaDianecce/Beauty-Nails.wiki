@@ -1,0 +1,1 @@
+En el levantamiento de requisitos, me dediqué a la búsqueda de cuatro sistemas similares al que buscaré desarrollar, analizando puntos negativos y positivos de cada uno, bien como el design de la pagina, menu, footer, etc. 
